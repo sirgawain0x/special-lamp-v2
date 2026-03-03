@@ -1,0 +1,113 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+
+[@tanstack/devtools-vite] Removed devtools code from: /src/routes/__root.tsx
+
+[32mΓ£ô[39m 676 modules transformed.
+node.exe : 
+[31mΓ£ù[39m Build 
+failed in 6.37s
+At C:\Program Files\nod
+ejs\npx.ps1:29 char:3
++   & $NODE_EXE 
+$NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([31mΓ£ù[39m   
+  Build failed in 6    
+.37s:String) [], R    
+emoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+[31merror during 
+build:
+[31m[vite]: Rollup 
+failed to resolve 
+import 
+"@thirdweb-dev/react" 
+from "C:/Users/g2mus/De
+veloper/special-lamp-v2
+/creative-marketplace/s
+rc/components/liveaucti
+ons/LiveAuctions.tsx".
+This is most likely 
+unintended because it 
+can break your 
+application at runtime.
+If you do want to 
+externalize this 
+module explicitly add 
+it to
+`build.rollupOptions.ex
+ternal`[31m
+    at viteLog (file://
+/C:/Users/g2mus/Develop
+er/special-lamp-v2/crea
+tive-marketplace/node_m
+odules/vite/dist/node/c
+hunks/config.js:33635:5
+7)
+    at file:///C:/Users
+/g2mus/Developer/specia
+l-lamp-v2/creative-mark
+etplace/node_modules/vi
+te/dist/node/chunks/con
+fig.js:33669:73
+    at onwarn (file:///
+C:/Users/g2mus/Develope
+r/special-lamp-v2/creat
+ive-marketplace/node_mo
+dules/@vitejs/plugin-re
+act/dist/index.js:76:7)
+    at file:///C:/Users
+/g2mus/Developer/specia
+l-lamp-v2/creative-mark
+etplace/node_modules/vi
+te/dist/node/chunks/con
+fig.js:33669:28
+    at onRollupLog (fil
+e:///C:/Users/g2mus/Dev
+eloper/special-lamp-v2/
+creative-marketplace/no
+de_modules/vite/dist/no
+de/chunks/config.js:336
+64:63)
+    at onLog (file:///C
+:/Users/g2mus/Developer
+/special-lamp-v2/creati
+ve-marketplace/node_mod
+ules/vite/dist/node/chu
+nks/config.js:33467:4)
+    at file:///C:/Users
+/g2mus/Developer/specia
+l-lamp-v2/creative-mark
+etplace/node_modules/ro
+llup/dist/es/shared/nod
+e-entry.js:20981:32
+    at Object.logger 
+[as onLog] (file:///C:/
+Users/g2mus/Developer/s
+pecial-lamp-v2/creative
+-marketplace/node_modul
+es/rollup/dist/es/share
+d/node-entry.js:22968:9
+)
+    at ModuleLoader.han
+dleInvalidResolvedId (f
+ile:///C:/Users/g2mus/D
+eveloper/special-lamp-v
+2/creative-marketplace/
+node_modules/rollup/dis
+t/es/shared/node-entry.
+js:21712:26)
+    at file:///C:/Users
+/g2mus/Developer/specia
+l-lamp-v2/creative-mark
+etplace/node_modules/ro
+llup/dist/es/shared/nod
+e-entry.js:21670:26[39
+m

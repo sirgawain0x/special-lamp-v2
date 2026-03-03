@@ -1,0 +1,99 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+
+[@tanstack/devtools-vite] Removed devtools code from: /src/routes/__root.tsx
+
+[32mΓ£ô[39m 324 modules transformed.
+node.exe : 
+[31mΓ£ù[39m Build 
+failed in 3.48s
+At C:\Program Files\nod
+ejs\npx.ps1:29 char:3
++   & $NODE_EXE 
+$NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: ([31mΓ£ù[39m   
+  Build failed in 3    
+.48s:String) [], R    
+emoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+[31merror during 
+build:
+[31m[commonjs--resolve
+r] Missing "./scss" 
+specifier in "swiper" 
+package[31m
+    at e (file:///C:/Us
+ers/g2mus/Developer/spe
+cial-lamp-v2/creative-m
+arketplace/node_modules
+/vite/dist/node/chunks/
+config.js:6651:8)
+    at n (file:///C:/Us
+ers/g2mus/Developer/spe
+cial-lamp-v2/creative-m
+arketplace/node_modules
+/vite/dist/node/chunks/
+config.js:6663:14)
+    at o (file:///C:/Us
+ers/g2mus/Developer/spe
+cial-lamp-v2/creative-m
+arketplace/node_modules
+/vite/dist/node/chunks/
+config.js:6691:10)
+    at resolveExportsOr
+Imports (file:///C:/Use
+rs/g2mus/Developer/spec
+ial-lamp-v2/creative-ma
+rketplace/node_modules/
+vite/dist/node/chunks/c
+onfig.js:32827:45)
+    at 
+resolveDeepImport (file
+:///C:/Users/g2mus/Deve
+loper/special-lamp-v2/c
+reative-marketplace/nod
+e_modules/vite/dist/nod
+e/chunks/config.js:3284
+1:22)
+    at tryNodeResolve (
+file:///C:/Users/g2mus/
+Developer/special-lamp-
+v2/creative-marketplace
+/node_modules/vite/dist
+/node/chunks/config.js:
+32716:70)
+    at Object.handler (
+file:///C:/Users/g2mus/
+Developer/special-lamp-
+v2/creative-marketplace
+/node_modules/vite/dist
+/node/chunks/config.js:
+32555:16)
+    at Object.handler (
+file:///C:/Users/g2mus/
+Developer/special-lamp-
+v2/creative-marketplace
+/node_modules/vite/dist
+/node/chunks/config.js:
+33706:13)
+    at file:///C:/Users
+/g2mus/Developer/specia
+l-lamp-v2/creative-mark
+etplace/node_modules/ro
+llup/dist/es/shared/nod
+e-entry.js:22571:40
+    at async PluginDriv
+er.hookFirstAndGetPlugi
+n (file:///C:/Users/g2m
+us/Developer/special-la
+mp-v2/creative-marketpl
+ace/node_modules/rollup
+/dist/es/shared/node-en
+try.js:22453:28)[39m

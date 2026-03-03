@@ -1,0 +1,437 @@
+
+> build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+
+[@tanstack/devtools-vite] Removed devtools code from: /src/routes/__root.tsx
+
+[32m✓[39m 707 modules transformed.
+rendering chunks...
+computing gzip size...
+[2m.output/public/[22m[32massets/60x60-BiBxkTAH.png                  [39m[1m[2m    6.85 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/1-Ch8Ozxer.png                      [39m[1m[2m    7.10 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/2-B08JvzzZ.png                      [39m[1m[2m    7.29 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/author-cl2-5UC9Qwmx.jpg             [39m[1m[2m    8.15 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection5-Di9zbHCl.jpg            [39m[1m[2m    8.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection2-uKELRYtb.jpg            [39m[1m[2m    8.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection6-FEjcq_Dy.jpg            [39m[1m[2m    8.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection3-C-3syzLN.jpg            [39m[1m[2m    8.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection8-B2bfAPqL.jpg            [39m[1m[2m    8.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection9-BD9fPwau.jpg            [39m[1m[2m    8.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection12-CXn3Tz8_.jpg           [39m[1m[2m    8.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection11-BF40-zC7.jpg           [39m[1m[2m    8.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection1-nHtIehKm.jpg            [39m[1m[2m   10.15 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection7-BUZjMbJZ.jpg            [39m[1m[2m   10.15 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection4-DAM3qBpH.jpg            [39m[1m[2m   10.15 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection10-BJMU2eP3.jpg           [39m[1m[2m   10.16 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection36-Bit9L6-2.jpg           [39m[1m[2m   10.25 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection35-fWDZzUFS.jpg           [39m[1m[2m   10.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection38-B3y-1ngA.jpg           [39m[1m[2m   10.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection39-iZSXBWH3.jpg           [39m[1m[2m   10.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection37-BlRCXMNK.jpg           [39m[1m[2m   10.32 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/collection34-CbTFfMaC.jpg           [39m[1m[2m   10.33 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/binasea-elPpofHN.ttf                [39m[1m[2m   13.22 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/binasea-BUBc7do5.woff               [39m[1m[2m   13.30 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/binasea-Bn-HpWbf.eot                [39m[1m[2m   13.37 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product51-mDo2cRoZ.jpg              [39m[1m[2m   14.56 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product1-CreSfi5q.jpg               [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product2-Dxnl46q3.jpg               [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product27-D6oes7XB.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product29-BU6zonBF.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product31-ofrFTXBE.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product28-13v5DK0S.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product52-DKPGWKNk.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product30-CJRoghBW.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product55-BN_3f5RY.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product53-CB016Xqh.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product57-DladyMcc.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product56-FVmUcUQ-.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product54-pEK_kthR.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product34-CSDgFEUI.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product32-DcUBR9ik.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product33-D-dtwqqO.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product36-CIHSgILa.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product35-DmLKo66e.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product38-Bv5Tfitg.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product41-Cyp1z1IK.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product40-JqW6akCj.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product37-CE9cTJF9.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product39-CDK6ov4_.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product42-CEXHNokg.jpg              [39m[1m[2m   14.57 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product3-ByrwUKZ6.jpg               [39m[1m[2m   18.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product44-D9YGXtLl.jpg              [39m[1m[2m   18.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product48-B4QP7t9h.jpg              [39m[1m[2m   18.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product45-tC8CWrCC.jpg              [39m[1m[2m   18.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product49-CGoApYoz.jpg              [39m[1m[2m   18.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product50-DdJ9IWZM.jpg              [39m[1m[2m   18.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product47-CZO3v9tK.jpg              [39m[1m[2m   18.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/product46-DjoqtmbX.jpg              [39m[1m[2m   18.26 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/logo_blk-D9eiDx-2.png               [39m[1m[2m   26.99 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/logo_wht-DtCRC_n8.png               [39m[1m[2m   27.27 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/binasea-COtAfSn0.svg                [39m[1m[2m   45.06 kB[22m[1m[22m[2m │ gzip:  16.50 kB[22m
+[2m.output/public/[22m[32massets/fa-brands-400-CEfVhjWN.woff2        [39m[1m[2m   76.64 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-brands-400-DT0Vyvm_.woff         [39m[1m[2m   89.82 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-slider-CAgnpmhI.png              [39m[1m[2m  124.15 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-brands-400-C8UHUCY6.ttf          [39m[1m[2m  132.73 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-brands-400-CP9nsfkC.eot          [39m[1m[2m  133.03 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-solid-900-p-jifTdU.woff2         [39m[1m[2m  141.60 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-regular-400-Cr2FNZdb.woff2       [39m[1m[2m  174.36 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-duotone-900-BpmyxYSb.woff2       [39m[1m[2m  188.56 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-solid-900-BOyiZ5cj.woff          [39m[1m[2m  188.72 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-light-300-BYl9dBP1.woff2         [39m[1m[2m  190.44 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/Monster-C4SfnWj6.png                [39m[1m[2m  230.27 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-regular-400-DOjnGd1s.woff        [39m[1m[2m  231.25 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-light-300-CmoSlUK-.woff          [39m[1m[2m  252.88 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-duotone-900-BX3y1NPs.woff        [39m[1m[2m  268.07 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-slider-home-6-dark-F_E224_p.png  [39m[1m[2m  363.20 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-slider-home-6-3vTSluT2.png       [39m[1m[2m  381.07 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-solid-900-BeR8VrNr.ttf           [39m[1m[2m  388.56 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-solid-900-3h6s7umj.eot           [39m[1m[2m  388.85 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-regular-400-C9iBWEG2.ttf         [39m[1m[2m  455.68 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-regular-400-CXfT4XM7.eot         [39m[1m[2m  455.97 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-light-300-Z0k3o4xd.ttf           [39m[1m[2m  495.06 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-light-300-C07KqNhL.eot           [39m[1m[2m  495.34 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-duotone-900-Dd2fbIk9.ttf         [39m[1m[2m  571.78 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-duotone-900-fy2p_c_K.eot         [39m[1m[2m  572.08 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-home-2-C6zXmdT5.png              [39m[1m[2m  621.55 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-home-1-dark-DdG8uGd-.png         [39m[1m[2m  639.44 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-home-4-dark--UhEzGrR.png         [39m[1m[2m  675.19 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-brands-400-CrAusQzL.svg          [39m[1m[2m  719.42 kB[22m[1m[22m[2m │ gzip: 240.63 kB[22m
+[2m.output/public/[22m[32massets/bg-home-1-BDyw4aYV.png              [39m[1m[2m  721.82 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-home-2-dark-CObkTAQW.png         [39m[1m[2m  736.89 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-home-4-BbZY6Q4-.png              [39m[1m[2m1,030.29 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-home-3-dark-D85F3VDn.png         [39m[1m[2m1,108.72 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-home-3-Bfyeu7Yx.png              [39m[1m[2m1,135.17 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/bg-home-5-7U9XKCFn.png              [39m[1m[2m1,238.91 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-solid-900-CQZNVaq0.svg           [39m[1m[2m1,780.03 kB[22m[1m[22m[2m │ gzip: 465.05 kB[22m
+[2m.output/public/[22m[32massets/Fashion-8GPI_4KX.gif                [39m[1m[2m2,106.61 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/fa-regular-400-DpdCaEUQ.svg         [39m[1m[2m2,175.97 kB[22m[1m[22m[2m │ gzip: 597.12 kB[22m
+[2m.output/public/[22m[32massets/fa-light-300-D2IQCV4T.svg           [39m[1m[2m2,434.86 kB[22m[1m[22m[2m │ gzip: 668.76 kB[22m
+[2m.output/public/[22m[32massets/fa-duotone-900-DWHM1Z0c.svg         [39m[1m[2m2,606.24 kB[22m[1m[22m[2m │ gzip: 702.73 kB[22m
+[2m.output/public/[22m[32massets/videos-DSe8Mlt3.gif                 [39m[1m[2m2,873.44 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/sports-BZt4XhQm.gif                 [39m[1m[2m3,776.95 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/Music-x5w4nM-6.gif                  [39m[1m[2m4,848.60 kB[22m[1m[22m
+[2m.output/public/[22m[32massets/digital-art-BBsZCu58.gif            [39m[1m[2m5,249.84 kB[22m[1m[22m
+[2m.output/public/[22m[35massets/index-BgMoVGdI.css                  [39m[1m[2m   23.84 kB[22m[1m[22m[2m │ gzip:   4.03 kB[22m
+[2m.output/public/[22m[35massets/styles-Ccxl2BSe.css                 [39m[1m[2m   25.69 kB[22m[1m[22m[2m │ gzip:   6.25 kB[22m
+[2m.output/public/[22m[35massets/main-CIbmfCqP.css                   [39m[1m[2m  285.56 kB[22m[1m[22m[2m │ gzip:  51.13 kB[22m
+[2m.output/public/[22m[36massets/about-DcHLOh9q.js                   [39m[1m[2m    0.69 kB[22m[1m[22m[2m │ gzip:   0.42 kB[22m
+[2m.output/public/[22m[36massets/index-CIZyu1-O.js                   [39m[1m[2m  277.96 kB[22m[1m[22m[2m │ gzip:  75.61 kB[22m
+[2m.output/public/[22m[36massets/main-D8oZQkPT.js                    [39m[1m[2m  353.67 kB[22m[1m[22m[2m │ gzip: 112.95 kB[22m
+[32m✓ built in 6.16s[39m
+[36mvite v7.3.1 [32mbuilding ssr environment for production...[36m[39m
+transforming...
+
+[@tanstack/devtools-vite] Removed devtools code from: /src/routes/__root.tsx
+
+[33m"createRequestHandler", "defineHandlerCallback", "transformPipeableStreamWithRouter" and "transformReadableStreamWithRouter" are imported from external module "@tanstack/router-core/ssr/server" but never used in "node_modules/@tanstack/start-server-core/dist/esm/index.js".[39m
+[33m"RawStream" is imported from external module "@tanstack/router-core" but never used in "node_modules/@tanstack/start-client-core/dist/esm/index.js".[39m
+[33m"hydrate" and "json" are imported from external module "@tanstack/router-core/ssr/client" but never used in "node_modules/@tanstack/start-client-core/dist/esm/index.js".[39m
+[33m"default" is imported from external module "react" but never used in "src/components/header/DarkMode.tsx", "src/components/create/Create.tsx", "src/components/collection/Collection.tsx", "src/components/topseller/TopSeller.tsx", "src/components/liveauctions/LiveAuctions.tsx", "src/components/layouts/CardModal.tsx", "src/components/explore/Explore.tsx", "src/components/header/index.tsx", "src/components/footer/index.tsx", "src/components/banner/Banner01.tsx", "src/components/category/Category.tsx" and "src/components/hotpick/HotPick.tsx".[39m
+[32m✓[39m 182 modules transformed.
+rendering chunks...
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/60x60-BiBxkTAH.png                      [39m[1m[2m    6.85 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/1-Ch8Ozxer.png                          [39m[1m[2m    7.10 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/2-B08JvzzZ.png                          [39m[1m[2m    7.29 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/author-cl2-5UC9Qwmx.jpg                 [39m[1m[2m    8.15 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection2-uKELRYtb.jpg                [39m[1m[2m    8.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection3-C-3syzLN.jpg                [39m[1m[2m    8.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection5-Di9zbHCl.jpg                [39m[1m[2m    8.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection6-FEjcq_Dy.jpg                [39m[1m[2m    8.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection9-BD9fPwau.jpg                [39m[1m[2m    8.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection8-B2bfAPqL.jpg                [39m[1m[2m    8.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection11-BF40-zC7.jpg               [39m[1m[2m    8.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection12-CXn3Tz8_.jpg               [39m[1m[2m    8.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection1-nHtIehKm.jpg                [39m[1m[2m   10.15 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection4-DAM3qBpH.jpg                [39m[1m[2m   10.15 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection7-BUZjMbJZ.jpg                [39m[1m[2m   10.15 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection10-BJMU2eP3.jpg               [39m[1m[2m   10.16 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection36-Bit9L6-2.jpg               [39m[1m[2m   10.25 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection35-fWDZzUFS.jpg               [39m[1m[2m   10.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection38-B3y-1ngA.jpg               [39m[1m[2m   10.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection39-iZSXBWH3.jpg               [39m[1m[2m   10.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection37-BlRCXMNK.jpg               [39m[1m[2m   10.32 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/collection34-CbTFfMaC.jpg               [39m[1m[2m   10.33 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/binasea-elPpofHN.ttf                    [39m[1m[2m   13.22 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/binasea-BUBc7do5.woff                   [39m[1m[2m   13.30 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/binasea-Bn-HpWbf.eot                    [39m[1m[2m   13.37 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product51-mDo2cRoZ.jpg                  [39m[1m[2m   14.56 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product1-CreSfi5q.jpg                   [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product2-Dxnl46q3.jpg                   [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product27-D6oes7XB.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product30-CJRoghBW.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product52-DKPGWKNk.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product31-ofrFTXBE.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product53-CB016Xqh.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product54-pEK_kthR.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product28-13v5DK0S.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product29-BU6zonBF.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product57-DladyMcc.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product56-FVmUcUQ-.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product55-BN_3f5RY.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product32-DcUBR9ik.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product33-D-dtwqqO.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product35-DmLKo66e.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product37-CE9cTJF9.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product34-CSDgFEUI.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product36-CIHSgILa.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product38-Bv5Tfitg.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product39-CDK6ov4_.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product41-Cyp1z1IK.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product42-CEXHNokg.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product40-JqW6akCj.jpg                  [39m[1m[2m   14.57 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product3-ByrwUKZ6.jpg                   [39m[1m[2m   18.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product45-tC8CWrCC.jpg                  [39m[1m[2m   18.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product49-CGoApYoz.jpg                  [39m[1m[2m   18.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product48-B4QP7t9h.jpg                  [39m[1m[2m   18.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product46-DjoqtmbX.jpg                  [39m[1m[2m   18.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product47-CZO3v9tK.jpg                  [39m[1m[2m   18.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product50-DdJ9IWZM.jpg                  [39m[1m[2m   18.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/product44-D9YGXtLl.jpg                  [39m[1m[2m   18.26 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/logo_blk-D9eiDx-2.png                   [39m[1m[2m   26.99 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/logo_wht-DtCRC_n8.png                   [39m[1m[2m   27.27 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/binasea-COtAfSn0.svg                    [39m[1m[2m   45.06 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-brands-400-CEfVhjWN.woff2            [39m[1m[2m   76.64 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-brands-400-DT0Vyvm_.woff             [39m[1m[2m   89.82 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-slider-CAgnpmhI.png                  [39m[1m[2m  124.15 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-brands-400-C8UHUCY6.ttf              [39m[1m[2m  132.73 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-brands-400-CP9nsfkC.eot              [39m[1m[2m  133.03 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-solid-900-p-jifTdU.woff2             [39m[1m[2m  141.60 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-regular-400-Cr2FNZdb.woff2           [39m[1m[2m  174.36 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-duotone-900-BpmyxYSb.woff2           [39m[1m[2m  188.56 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-solid-900-BOyiZ5cj.woff              [39m[1m[2m  188.72 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-light-300-BYl9dBP1.woff2             [39m[1m[2m  190.44 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/Monster-C4SfnWj6.png                    [39m[1m[2m  230.27 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-regular-400-DOjnGd1s.woff            [39m[1m[2m  231.25 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-light-300-CmoSlUK-.woff              [39m[1m[2m  252.88 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-duotone-900-BX3y1NPs.woff            [39m[1m[2m  268.07 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-slider-home-6-dark-F_E224_p.png      [39m[1m[2m  363.20 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-slider-home-6-3vTSluT2.png           [39m[1m[2m  381.07 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-solid-900-BeR8VrNr.ttf               [39m[1m[2m  388.56 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-solid-900-3h6s7umj.eot               [39m[1m[2m  388.85 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-regular-400-C9iBWEG2.ttf             [39m[1m[2m  455.68 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-regular-400-CXfT4XM7.eot             [39m[1m[2m  455.97 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-light-300-Z0k3o4xd.ttf               [39m[1m[2m  495.06 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-light-300-C07KqNhL.eot               [39m[1m[2m  495.34 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-duotone-900-Dd2fbIk9.ttf             [39m[1m[2m  571.78 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-duotone-900-fy2p_c_K.eot             [39m[1m[2m  572.08 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-2-C6zXmdT5.png                  [39m[1m[2m  621.55 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-1-dark-DdG8uGd-.png             [39m[1m[2m  639.44 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-4-dark--UhEzGrR.png             [39m[1m[2m  675.19 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-brands-400-CrAusQzL.svg              [39m[1m[2m  719.42 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-1-BDyw4aYV.png                  [39m[1m[2m  721.82 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-2-dark-CObkTAQW.png             [39m[1m[2m  736.89 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-4-BbZY6Q4-.png                  [39m[1m[2m1,030.29 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-3-dark-D85F3VDn.png             [39m[1m[2m1,108.72 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-3-Bfyeu7Yx.png                  [39m[1m[2m1,135.17 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/bg-home-5-7U9XKCFn.png                  [39m[1m[2m1,238.91 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-solid-900-CQZNVaq0.svg               [39m[1m[2m1,780.03 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/Fashion-8GPI_4KX.gif                    [39m[1m[2m2,106.61 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-regular-400-DpdCaEUQ.svg             [39m[1m[2m2,175.97 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-light-300-D2IQCV4T.svg               [39m[1m[2m2,434.86 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/fa-duotone-900-DWHM1Z0c.svg             [39m[1m[2m2,606.24 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/videos-DSe8Mlt3.gif                     [39m[1m[2m2,873.44 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/sports-BZt4XhQm.gif                     [39m[1m[2m3,776.95 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/Music-x5w4nM-6.gif                      [39m[1m[2m4,848.60 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[32massets/digital-art-BBsZCu58.gif                [39m[1m[2m5,249.84 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[35massets/index-BgMoVGdI.css                      [39m[1m[2m   23.84 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[35massets/styles-Ccxl2BSe.css                     [39m[1m[2m   25.69 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[35massets/router-CIbmfCqP.css                     [39m[1m[2m  285.56 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[36massets/start-HYkvq4Ni.js                       [39m[1m[2m    0.06 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[36massets/about-CXr0J6fq.js                       [39m[1m[2m    0.84 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[36massets/_tanstack-start-manifest_v-BFx6eKJA.js  [39m[1m[2m    1.09 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[36massets/router-DDIiL5b1.js                      [39m[1m[2m   15.68 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[36mindex.js                                       [39m[1m[2m   37.95 kB[22m[1m[22m
+[2mnode_modules/.nitro/vite/services/ssr/[22m[36massets/index-CDbQXOaB.js                       [39m[1m[2m  112.50 kB[22m[1m[22m
+[32m✓ built in 2.79s[39m
+
+[90m[[90mnitro[90m][39m [35m◐[39m Building [[35mNitro[39m] [2m(preset: [36mnode-server[39m, compatibility: [36m2026-02-25[39m)[22m
+[90m[[90mnitro[90m][39m [32m✔[39m Generated public [36m.output/public[39m
+[36mvite v7.3.1 [32mbuilding nitro environment for production...[36m[39m
+transforming...
+[33mnode_modules/@tanstack/react-query/build/modern/useQuery.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useQuery.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useQueries.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useQueries.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useIsFetching.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useIsFetching.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/QueryErrorResetBoundary.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/QueryErrorResetBoundary.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/HydrationBoundary.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/HydrationBoundary.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/QueryClientProvider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/QueryClientProvider.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useMutationState.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useMutationState.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useInfiniteQuery.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useInfiniteQuery.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useMutation.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useMutation.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/IsRestoringProvider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/IsRestoringProvider.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useSuspenseQueries.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseQueries.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useSuspenseQuery.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseQuery.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/errorBoundaryUtils.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/errorBoundaryUtils.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AccordionCollapse.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AccordionCollapse.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AccordionContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AccordionContext.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AccordionButton.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AccordionButton.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Accordion.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Accordion.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AccordionHeader.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AccordionHeader.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AccordionBody.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AccordionBody.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AccordionItem.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AccordionItem.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AlertHeading.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AlertHeading.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Alert.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Alert.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/BreadcrumbItem.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/BreadcrumbItem.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AlertLink.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AlertLink.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Button.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Button.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Breadcrumb.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Breadcrumb.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ButtonGroup.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ButtonGroup.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Card.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Card.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ButtonToolbar.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ButtonToolbar.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Badge.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Badge.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardGroup.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardGroup.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardHeader.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardHeader.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardFooter.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardFooter.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardLink.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardLink.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardSubtitle.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardSubtitle.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardText.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardText.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CarouselItem.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CarouselItem.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardImgOverlay.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardImgOverlay.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardBody.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardBody.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardImg.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardImg.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CarouselCaption.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CarouselCaption.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Carousel.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Carousel.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Container.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Container.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Col.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Col.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardTitle.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardTitle.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/DropdownHeader.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/DropdownHeader.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Dropdown.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Dropdown.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/DropdownItem.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/DropdownItem.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/DropdownDivider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/DropdownDivider.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/DropdownItemText.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/DropdownItemText.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/DropdownToggle.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/DropdownToggle.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Figure.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Figure.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FigureCaption.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FigureCaption.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormFloating.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormFloating.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FloatingLabel.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FloatingLabel.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormCheck.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormCheck.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormSelect.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormSelect.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Image.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Image.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/InputGroup.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/InputGroup.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormText.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormText.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Modal.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Modal.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ModalBody.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ModalBody.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ModalFooter.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ModalFooter.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ModalDialog.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ModalDialog.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ModalHeader.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ModalHeader.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ModalTitle.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ModalTitle.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavbarBrand.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavbarBrand.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Nav.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Nav.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Navbar.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Navbar.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavbarOffcanvas.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavbarOffcanvas.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavbarText.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavbarText.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavbarToggle.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavbarToggle.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavDropdown.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavDropdown.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavLink.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavLink.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Offcanvas.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Offcanvas.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavbarCollapse.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavbarCollapse.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/OffcanvasBody.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/OffcanvasBody.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavItem.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavItem.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Overlay.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Overlay.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/OffcanvasHeader.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/OffcanvasHeader.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/OffcanvasTitle.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/OffcanvasTitle.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/OffcanvasToggling.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/OffcanvasToggling.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Pagination.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Pagination.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ProgressBar.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ProgressBar.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/PopoverHeader.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/PopoverHeader.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/PopoverBody.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/PopoverBody.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Popover.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Popover.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Ratio.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Ratio.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Row.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Row.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Stack.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Stack.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Spinner.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Spinner.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/TabContent.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/TabContent.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Toast.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Toast.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Table.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Table.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ToastBody.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ToastBody.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/TabPane.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/TabPane.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ToastContainer.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ToastContainer.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ToggleButton.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ToggleButton.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ToastHeader.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ToastHeader.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ThemeProvider.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ThemeProvider.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/Tooltip.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/Tooltip.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormControl.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormControl.js" was ignored.[39m
+[33mnode_modules/@tanstack/react-query/build/modern/useBaseQuery.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/@tanstack/react-query/build/modern/useBaseQuery.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ListGroup.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ListGroup.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/DropdownMenu.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/DropdownMenu.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/OverlayTrigger.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/OverlayTrigger.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ListGroupItem.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ListGroupItem.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormLabel.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormLabel.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AccordionItemContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AccordionItemContext.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/CardHeaderContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/CardHeaderContext.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/TransitionWrapper.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/TransitionWrapper.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/InputGroupContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/InputGroupContext.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/DropdownContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/DropdownContext.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormCheckInput.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormCheckInput.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormContext.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormCheckLabel.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormCheckLabel.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/FormRange.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/FormRange.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/InputGroupText.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/InputGroupText.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ModalContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ModalContext.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/AbstractModalHeader.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/AbstractModalHeader.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/NavbarContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/NavbarContext.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/useOverlayOffset.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/useOverlayOffset.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/usePlaceholder.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/usePlaceholder.js" was ignored.[39m
+[33mnode_modules/react-bootstrap/esm/ToastContext.js (1:0): Module level directives cause errors when bundled, "use client" in "node_modules/react-bootstrap/esm/ToastContext.js" was ignored.[39m
+[32m✓[39m 630 modules transformed.
+rendering chunks...
+[2m.output/server/[22m[36m_libs/crossws.mjs                        [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/hookable.mjs                       [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/unctx.mjs                          [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/ohash.mjs                          [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/unstorage.mjs                      [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/croner.mjs                         [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tanstack__store.mjs                [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/use-sync-external-store.mjs        [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tanstack__react-store.mjs          [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/invariant.mjs                      [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/react-lifecycles-compat.mjs        [39m[1m[2m  0.00 kB[22m[1m[22m
+[2m.output/server/[22m[36m_ssr/start-HYkvq4Ni.mjs                  [39m[1m[2m  0.06 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tiny-warning.mjs                   [39m[1m[2m  0.07 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tiny-invariant.mjs                 [39m[1m[2m  0.18 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/rou3.mjs                           [39m[1m[2m  0.21 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/warning.mjs                        [39m[1m[2m  0.25 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tanstack__react-query.mjs          [39m[1m[2m  0.46 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/clsx.mjs                           [39m[1m[2m  0.51 kB[22m[1m[22m
+[2m.output/server/[22m[36m_chunks/ssr-renderer.mjs                 [39m[1m[2m  0.57 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/truncate-eth-address.mjs           [39m[1m[2m  0.72 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/babel__runtime.mjs                 [39m[1m[2m  0.94 kB[22m[1m[22m
+[2m.output/server/[22m[36m_ssr/about-CXr0J6fq.mjs                  [39m[1m[2m  0.94 kB[22m[1m[22m
+[2m.output/server/[22m[36m_tanstack-start-manifest_v-BFx6eKJA.mjs  [39m[1m[2m  1.09 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/ufo.mjs                            [39m[1m[2m  1.31 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/seroval-plugins.mjs                [39m[1m[2m  1.47 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/cookie-es.mjs                      [39m[1m[2m  1.57 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/classnames.mjs                     [39m[1m[2m  1.87 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/isbot.mjs                          [39m[1m[2m  2.41 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/dequal.mjs                         [39m[1m[2m  2.45 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/prop-types.mjs                     [39m[1m[2m  2.56 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/uncontrollable.mjs                 [39m[1m[2m  4.61 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tanstack__history.mjs              [39m[1m[2m  6.16 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/react-aria__ssr.mjs                [39m[1m[2m  6.91 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/react-transition-group.mjs         [39m[1m[2m  8.38 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/dom-helpers.mjs                    [39m[1m[2m  8.45 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/h3-v2.mjs                          [39m[1m[2m  9.41 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/h3.mjs                             [39m[1m[2m 13.79 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/react-tabs.mjs                     [39m[1m[2m 17.73 kB[22m[1m[22m
+[2m.output/server/[22m[36m_ssr/router-DDIiL5b1.mjs                 [39m[1m[2m 18.13 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/restart__hooks.mjs                 [39m[1m[2m 19.56 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/react.mjs                          [39m[1m[2m 21.05 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/srvx.mjs                           [39m[1m[2m 25.54 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/react-bootstrap.mjs                [39m[1m[2m 28.40 kB[22m[1m[22m
+[2m.output/server/[22m[36mindex.mjs                                [39m[1m[2m 37.63 kB[22m[1m[22m
+[2m.output/server/[22m[36m_ssr/index.mjs                           [39m[1m[2m 38.36 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tanstack__react-router.mjs         [39m[1m[2m 46.72 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/seroval.mjs                        [39m[1m[2m 48.03 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tanstack__query-core.mjs           [39m[1m[2m 53.81 kB[22m[1m[22m
+[2m.output/server/[22m[36m_ssr/index-CDbQXOaB.mjs                  [39m[1m[2m118.43 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/restart__ui.mjs                    [39m[1m[2m126.50 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/tanstack__router-core.mjs          [39m[1m[2m155.31 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/swiper.mjs                         [39m[1m[2m222.49 kB[22m[1m[22m
+[2m.output/server/[22m[36m_libs/react-dom.mjs                      [39m[1m[33m509.33 kB[39m[22m
+[32m✓ built in 11.42s[39m
+[36mℹ[39m Generated [36m.output/nitro.json[39m
+
+[90m[[90mnitro[90m][39m [32m✔[39m You can preview this build using [36mnpx vite preview[39m

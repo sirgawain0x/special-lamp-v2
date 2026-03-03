@@ -1,0 +1,44 @@
+import { createFileRoute } from '@tanstack/react-router'
+
+export const Route = createFileRoute('/')({ component: App })
+
+import dataBanner from '../const/context/banner';
+import dataCategory from '../const/context/category';
+import dataCollection from '../assets/fake-data/data-collection';
+import dataCreate from '../assets/fake-data/data-create';
+import dataExplore from '../assets/fake-data/data-explore';
+import dataHotpick from '../assets/fake-data/data-hotpick';
+import dataLiveauction from '../const/context/auctions';
+import dataSeller from '../assets/fake-data/data-topseller';
+import Banner01 from '../components/banner/Banner01';
+import Category from '../components/category/Category';
+import Collection from '../components/collection/Collection';
+import Create from '../components/create/Create';
+import Explore from '../components/explore/Explore';
+import HotPick from '../components/hotpick/HotPick';
+import LiveAuctions from '../components/liveauctions/LiveAuctions';
+import TopSeller from '../components/topseller/TopSeller';
+
+function App() {
+  return (
+    <div className="home-1">
+      <div id='page'>
+        <Banner01 data={dataBanner} />
+
+        <Category data={dataCategory} />
+
+        <LiveAuctions data={dataLiveauction} />
+
+        <Create data={dataCreate} />
+
+        <HotPick data={dataHotpick} />
+
+        <Collection data={dataCollection} />
+
+        <TopSeller data={dataSeller} />
+
+        <Explore data={dataExplore} />
+      </div>
+    </div>
+  )
+}
